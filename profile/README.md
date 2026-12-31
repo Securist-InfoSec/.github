@@ -1,28 +1,19 @@
 # Securist
 
-**Autonomous pentesting that runs on your machine.**
+[secur.ist](https://secur.ist/) · [Security](https://secur.ist/trust/security) · [Developers](https://secur.ist/developers)
 
-There is no upload button. The planner, workers, tools, traffic capture, and evidence graph stay on the machine that owns the engagement. Every finding is bound to the request and response that prove it.
+Securist helps teams review security findings and decide what to fix. A person responsible for the target authorizes the scope before active testing. Keep raw evidence on the machine that collected it.
 
-[Private beta](https://secur.ist/) · [Simulated run](https://secur.ist/demo.html) · [Security](https://secur.ist/security.html) · [Source](https://secur.ist/source.html)
+## Public code
 
-## Repositories
+[securist-pentest](https://github.com/Securist-InfoSec/securist-pentest) contains the website, public request interfaces and installation pages. Start with its README for local development and the boundary between the website and the local app.
 
-| Repo | What it is |
-|---|---|
-| [`securist-pentest`](https://github.com/Securist-InfoSec/securist-pentest) | Public site, scoping assistant, simulated run, security and source pages |
-| engine mirror | Published with the first signed build |
-| benchmark | Lab targets, seeds, budgets, scoring, and the failure log |
+Other public projects and archived experiments in this organization are independent of the Securist release. Check each repository’s license and maintenance status before using it.
 
-## Boundaries
+## Responsible disclosure
 
-- No distributed scanning. Tool, scan, and exploit traffic originates only from the machine that owns the engagement.
-- No shared targets. No feature lets one install attack a host on another install's behalf.
-- No silent root CA. The capture certificate is explained, optional, and removable.
-- Authorized testing only. A named owner and written permission come before any task.
+Please report security issues privately to securist_info_sec@protonmail.com. Keep customer names, credentials, traffic captures and private reports out of public issues.
 
 ## License
 
 The engine is built on an AGPL-3.0 codebase. The corresponding source, including Securist patches, is offered with every distributed build.
-
-Contact: securist_info_sec@protonmail.com
